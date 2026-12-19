@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:28:15.760Z",
+  "generated_at": "2026-12-19T08:26:29.341Z",
   "source": "FOR THE CULTURE YouTube Video Engine (public RSS)",
   "count": 60,
   "videos": [
@@ -916,6 +916,22 @@
       "relevance_score": 16
     },
     {
+      "video_id": "EaNGJUC9vlM",
+      "title": "We’ve got Adeoluwa Akintoba with us on One More Thing",
+      "headline": "We’ve got Adeoluwa Akintoba with us on One More Thing",
+      "description": "",
+      "dek": "",
+      "source_name": "Zikoko",
+      "source_url": "https://www.youtube.com/@Zikoko",
+      "video_url": "https://www.youtube.com/watch?v=EaNGJUC9vlM",
+      "image_url": "https://i2.ytimg.com/vi/EaNGJUC9vlM/hqdefault.jpg",
+      "published_at": "2026-12-19T07:44:26+00:00",
+      "category": "CULTURE",
+      "media_type": "video",
+      "region": "Nigeria",
+      "relevance_score": 15
+    },
+    {
       "video_id": "uZlmJdE8mr8",
       "title": "Dating Life Be Like... Both Of Them Were Cheating 😭 #viralvideo #viralshorts",
       "headline": "Dating Life Be Like... Both Of Them Were Cheating 😭 #viralvideo #viralshorts",
@@ -943,22 +959,6 @@
       "image_url": "https://i4.ytimg.com/vi/oxg0j6U6BBk/hqdefault.jpg",
       "published_at": "2026-12-17T17:00:07+00:00",
       "category": "MUSIC",
-      "media_type": "video",
-      "region": "Nigeria",
-      "relevance_score": 15
-    },
-    {
-      "video_id": "EkZEso-Gib0",
-      "title": "What’s in Her Cart with J’Dess",
-      "headline": "What’s in Her Cart with J’Dess",
-      "description": "",
-      "dek": "",
-      "source_name": "Zikoko",
-      "source_url": "https://www.youtube.com/@Zikoko",
-      "video_url": "https://www.youtube.com/watch?v=EkZEso-Gib0",
-      "image_url": "https://i2.ytimg.com/vi/EkZEso-Gib0/hqdefault.jpg",
-      "published_at": "2026-12-17T15:33:16+00:00",
-      "category": "CULTURE",
       "media_type": "video",
       "region": "Nigeria",
       "relevance_score": 15
